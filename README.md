@@ -2,7 +2,7 @@
 
 Домашнее задание по линейной регрессии. В проекте сравниваются LinearRegression, Lasso, ElasticNet и Ridge, а лучшая модель используется в приложении Streamlit.
 
-**Приложение:** ожидает публикации в Streamlit Community Cloud.
+**Приложение:** https://hw1-regression-adv76mszgrcmyzrx6duqrh.streamlit.app/
 
 ## Результаты
 
